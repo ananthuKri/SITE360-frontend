@@ -1,0 +1,3543 @@
+{
+  "domain": "demo.vercel.store",
+  "total_pages": 27,
+  "pages": [
+    {
+      "page_id": "home",
+      "page_name": "home",
+      "url": "https://demo.vercel.store/",
+      "timestamp": "2025-12-24T10:18:48.447Z",
+      "performance_score": 50,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 0.64,
+          "displayValue": "2.6\u00a0s",
+          "numericValue": 2582.2200000000003
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.69,
+          "displayValue": "3.3\u00a0s",
+          "numericValue": 3323.2200000000003
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 0.02,
+          "displayValue": "3,050\u00a0ms",
+          "numericValue": 3048.0
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0",
+          "numericValue": 0.0
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.04,
+          "displayValue": "12.1\u00a0s",
+          "numericValue": 12069.459099370033
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.59,
+          "displayValue": "6.4\u00a0s",
+          "numericValue": 6446.02
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 70\u00a0ms",
+          "numericValue": 73.34199999999998
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "17 long tasks found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.8\u00a0s",
+          "numericValue": 802.8269999999981
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\home\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\home\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\home\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\home\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\home\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\home\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\home\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\home\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\home\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\home\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "46b3931b",
+      "page_name": "about",
+      "url": "https://demo.vercel.store/about",
+      "timestamp": "2025-12-24T10:18:48.472Z",
+      "performance_score": 56,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 0.23,
+          "displayValue": "4.0\u00a0s",
+          "numericValue": 4000.36
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.42,
+          "displayValue": "4.3\u00a0s",
+          "numericValue": 4304.360000000001
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 0.6,
+          "displayValue": "480\u00a0ms",
+          "numericValue": 480.00000000000045
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0",
+          "numericValue": 0.0
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.05,
+          "displayValue": "11.5\u00a0s",
+          "numericValue": 11485.809531173194
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.77,
+          "displayValue": "5.0\u00a0s",
+          "numericValue": 4976.210000000001
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 60\u00a0ms",
+          "numericValue": 60.72
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "8 long tasks found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.6\u00a0s",
+          "numericValue": 597.3479999999986
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\46b3931b\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\46b3931b\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\46b3931b\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\46b3931b\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\46b3931b\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\46b3931b\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\46b3931b\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\46b3931b\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\46b3931b\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\46b3931b\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "ca64a09c",
+      "page_name": "frequently-asked-questions",
+      "url": "https://demo.vercel.store/frequently-asked-questions",
+      "timestamp": "2025-12-24T10:18:50.721Z",
+      "performance_score": 100,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.0\u00a0s",
+          "numericValue": 988.593
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.4\u00a0s",
+          "numericValue": 1391.5929999999998
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 1.0,
+          "displayValue": "50\u00a0ms",
+          "numericValue": 50.0
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0",
+          "numericValue": 0.0
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.99,
+          "displayValue": "2.0\u00a0s",
+          "numericValue": 1982.4683363263316
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.1\u00a0s",
+          "numericValue": 2104.1929999999998
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 80\u00a0ms",
+          "numericValue": 77.382
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "1 long task found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.3\u00a0s",
+          "numericValue": 303.1899999999981
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ca64a09c\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ca64a09c\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ca64a09c\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ca64a09c\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ca64a09c\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ca64a09c\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ca64a09c\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ca64a09c\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ca64a09c\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ca64a09c\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "18d71e02",
+      "page_name": "privacy-policy",
+      "url": "https://demo.vercel.store/privacy-policy",
+      "timestamp": "2025-12-24T10:18:51.616Z",
+      "performance_score": 100,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.0\u00a0s",
+          "numericValue": 973.042
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.4\u00a0s",
+          "numericValue": 1444.042
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 0.99,
+          "displayValue": "80\u00a0ms",
+          "numericValue": 78.0
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0",
+          "numericValue": 0.0
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.99,
+          "displayValue": "2.0\u00a0s",
+          "numericValue": 1955.3173911611552
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.2\u00a0s",
+          "numericValue": 2154.842
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 80\u00a0ms",
+          "numericValue": 79.138
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "3 long tasks found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.5\u00a0s",
+          "numericValue": 472.1799999999988
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\18d71e02\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\18d71e02\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\18d71e02\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\18d71e02\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\18d71e02\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\18d71e02\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\18d71e02\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\18d71e02\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\18d71e02\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\18d71e02\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "06a943c5",
+      "page_name": "search",
+      "url": "https://demo.vercel.store/search",
+      "timestamp": "2025-12-24T10:19:57.327Z",
+      "performance_score": 97,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 0.99,
+          "displayValue": "1.1\u00a0s",
+          "numericValue": 1070.525
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.91,
+          "displayValue": "2.4\u00a0s",
+          "numericValue": 2397.525
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 0.99,
+          "displayValue": "70\u00a0ms",
+          "numericValue": 71.0
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0.007",
+          "numericValue": 0.0069066262516844605
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.99,
+          "displayValue": "2.0\u00a0s",
+          "numericValue": 1992.3621799398134
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.98,
+          "displayValue": "2.4\u00a0s",
+          "numericValue": 2400.025
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 60\u00a0ms",
+          "numericValue": 63.77699999999999
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "1 long task found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.4\u00a0s",
+          "numericValue": 407.6299999999992
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 0.0,
+          "displayValue": "Est savings of 28\u00a0KiB",
+          "numericValue": 150.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06a943c5\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06a943c5\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06a943c5\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06a943c5\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06a943c5\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06a943c5\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06a943c5\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06a943c5\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06a943c5\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06a943c5\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "bd5851ee",
+      "page_name": "searchsortlatest-desc",
+      "url": "https://demo.vercel.store/search?sort=latest-desc",
+      "timestamp": "2025-12-24T10:21:19.435Z",
+      "performance_score": 98,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.0\u00a0s",
+          "numericValue": 1003.86
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.93,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2305.86
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 1.0,
+          "displayValue": "30\u00a0ms",
+          "numericValue": 29.0
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0.007",
+          "numericValue": 0.0069066262516844605
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.99,
+          "displayValue": "2.0\u00a0s",
+          "numericValue": 1959.334724007557
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2305.8600000000006
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 70\u00a0ms",
+          "numericValue": 65.38000000000002
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "1 long task found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.3\u00a0s",
+          "numericValue": 292.7780000000003
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 0.0,
+          "displayValue": "Est savings of 21\u00a0KiB",
+          "numericValue": 150.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\bd5851ee\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\bd5851ee\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\bd5851ee\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\bd5851ee\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\bd5851ee\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\bd5851ee\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\bd5851ee\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\bd5851ee\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\bd5851ee\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\bd5851ee\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "14df9b73",
+      "page_name": "searchsortprice-asc",
+      "url": "https://demo.vercel.store/search?sort=price-asc",
+      "timestamp": "2025-12-24T10:21:38.427Z",
+      "performance_score": 98,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.0\u00a0s",
+          "numericValue": 1038.5962
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.92,
+          "displayValue": "2.4\u00a0s",
+          "numericValue": 2367.0962
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 0.99,
+          "displayValue": "90\u00a0ms",
+          "numericValue": 86.0
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0.007",
+          "numericValue": 0.0069066262516844605
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.99,
+          "displayValue": "2.1\u00a0s",
+          "numericValue": 2121.8630506460877
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.4\u00a0s",
+          "numericValue": 2369.6462
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 60\u00a0ms",
+          "numericValue": 62.453
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "1 long task found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.4\u00a0s",
+          "numericValue": 404.632999999997
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\14df9b73\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\14df9b73\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\14df9b73\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\14df9b73\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\14df9b73\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\14df9b73\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\14df9b73\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\14df9b73\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\14df9b73\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\14df9b73\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "9432d4db",
+      "page_name": "searchsortprice-desc",
+      "url": "https://demo.vercel.store/search?sort=price-desc",
+      "timestamp": "2025-12-24T10:21:41.354Z",
+      "performance_score": 97,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.0\u00a0s",
+          "numericValue": 1044.1100000000001
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.91,
+          "displayValue": "2.4\u00a0s",
+          "numericValue": 2425.11
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 0.99,
+          "displayValue": "70\u00a0ms",
+          "numericValue": 71.0
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0.007",
+          "numericValue": 0.0069066262516844605
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.99,
+          "displayValue": "2.1\u00a0s",
+          "numericValue": 2051.070949890629
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.98,
+          "displayValue": "2.4\u00a0s",
+          "numericValue": 2432.6100000000006
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 90\u00a0ms",
+          "numericValue": 91.244
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "1 long task found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.4\u00a0s",
+          "numericValue": 362.1739999999978
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9432d4db\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9432d4db\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9432d4db\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9432d4db\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9432d4db\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9432d4db\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9432d4db\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9432d4db\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9432d4db\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9432d4db\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "c6aefa5a",
+      "page_name": "searchsorttrending-desc",
+      "url": "https://demo.vercel.store/search?sort=trending-desc",
+      "timestamp": "2025-12-24T10:21:42.373Z",
+      "performance_score": 98,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.0\u00a0s",
+          "numericValue": 972.938
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.93,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2304.438
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 1.0,
+          "displayValue": "10\u00a0ms",
+          "numericValue": 14.0
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0.007",
+          "numericValue": 0.0069066262516844605
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.99,
+          "displayValue": "2.1\u00a0s",
+          "numericValue": 2118.6111655624763
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2305.3880000000004
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 70\u00a0ms",
+          "numericValue": 72.10900000000001
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "1 long task found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.2\u00a0s",
+          "numericValue": 226.2070000000002
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 0.5,
+          "displayValue": "Est savings of 27\u00a0KiB",
+          "numericValue": 0.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\c6aefa5a\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\c6aefa5a\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\c6aefa5a\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\c6aefa5a\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\c6aefa5a\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\c6aefa5a\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\c6aefa5a\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\c6aefa5a\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\c6aefa5a\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\c6aefa5a\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "ab60fc7e",
+      "page_name": "shipping-return-policy",
+      "url": "https://demo.vercel.store/shipping-return-policy",
+      "timestamp": "2025-12-24T10:20:28.076Z",
+      "performance_score": 100,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.0\u00a0s",
+          "numericValue": 963.112
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.4\u00a0s",
+          "numericValue": 1364.112
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 1.0,
+          "displayValue": "20\u00a0ms",
+          "numericValue": 20.0
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0",
+          "numericValue": 0.0
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.99,
+          "displayValue": "2.0\u00a0s",
+          "numericValue": 1975.810574874526
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.0\u00a0s",
+          "numericValue": 2048.8120000000004
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 70\u00a0ms",
+          "numericValue": 65.774
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "1 long task found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.3\u00a0s",
+          "numericValue": 260.0360000000002
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 0.5,
+          "displayValue": "Est savings of 28\u00a0KiB",
+          "numericValue": 0.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ab60fc7e\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ab60fc7e\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ab60fc7e\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ab60fc7e\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ab60fc7e\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ab60fc7e\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ab60fc7e\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ab60fc7e\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ab60fc7e\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\ab60fc7e\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "9e0f3114",
+      "page_name": "terms-conditions",
+      "url": "https://demo.vercel.store/terms-conditions",
+      "timestamp": "2025-12-24T10:20:25.650Z",
+      "performance_score": 100,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 0.99,
+          "displayValue": "1.1\u00a0s",
+          "numericValue": 1079.6307000000002
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.4\u00a0s",
+          "numericValue": 1447.6307000000002
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 0.99,
+          "displayValue": "80\u00a0ms",
+          "numericValue": 78.0
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0",
+          "numericValue": 0.0
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.99,
+          "displayValue": "2.0\u00a0s",
+          "numericValue": 2034.1415905041163
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.2\u00a0s",
+          "numericValue": 2186.1307
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 80\u00a0ms",
+          "numericValue": 81.46900000000001
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "2 long tasks found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.3\u00a0s",
+          "numericValue": 337.85599999999874
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9e0f3114\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9e0f3114\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9e0f3114\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9e0f3114\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9e0f3114\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9e0f3114\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9e0f3114\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9e0f3114\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9e0f3114\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\9e0f3114\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "0d616376",
+      "page_name": "acme-baby-cap",
+      "url": "https://demo.vercel.store/product/acme-baby-cap",
+      "timestamp": "2025-12-24T10:19:19.542Z",
+      "performance_score": 100,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 0.99,
+          "displayValue": "1.2\u00a0s",
+          "numericValue": 1202.7198
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.99,
+          "displayValue": "1.7\u00a0s",
+          "numericValue": 1735.7198
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 1.0,
+          "displayValue": "30\u00a0ms",
+          "numericValue": 26.5
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0",
+          "numericValue": 0.0
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.99,
+          "displayValue": "2.0\u00a0s",
+          "numericValue": 2033.4508208580794
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.98,
+          "displayValue": "2.4\u00a0s",
+          "numericValue": 2378.9197999999997
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 70\u00a0ms",
+          "numericValue": 71.83200000000001
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "2 long tasks found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.3\u00a0s",
+          "numericValue": 323.8949999999998
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 0.5,
+          "displayValue": "Est savings of 21\u00a0KiB",
+          "numericValue": 0.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\0d616376\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\0d616376\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\0d616376\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\0d616376\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\0d616376\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\0d616376\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\0d616376\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\0d616376\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\0d616376\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\0d616376\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "3283c449",
+      "page_name": "acme-baby-onesie",
+      "url": "https://demo.vercel.store/product/acme-baby-onesie",
+      "timestamp": "2025-12-24T10:19:19.429Z",
+      "performance_score": 97,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 0.99,
+          "displayValue": "1.1\u00a0s",
+          "numericValue": 1075.4625
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.92,
+          "displayValue": "2.4\u00a0s",
+          "numericValue": 2365.4625
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 1.0,
+          "displayValue": "40\u00a0ms",
+          "numericValue": 41.5
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 0.96,
+          "displayValue": "0.07",
+          "numericValue": 0.07011478424669418
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.99,
+          "displayValue": "2.2\u00a0s",
+          "numericValue": 2201.9801053441397
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.98,
+          "displayValue": "2.5\u00a0s",
+          "numericValue": 2499.6625000000004
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 70\u00a0ms",
+          "numericValue": 68.64800000000001
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "3 long tasks found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.4\u00a0s",
+          "numericValue": 423.05299999999926
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 0.0,
+          "displayValue": "Est savings of 27\u00a0KiB",
+          "numericValue": 150.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3283c449\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3283c449\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3283c449\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3283c449\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3283c449\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3283c449\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3283c449\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3283c449\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3283c449\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3283c449\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "f56d0d65",
+      "page_name": "acme-cup",
+      "url": "https://demo.vercel.store/product/acme-cup",
+      "timestamp": "2025-12-24T10:19:19.677Z",
+      "performance_score": 82,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 0.99,
+          "displayValue": "1.2\u00a0s",
+          "numericValue": 1207.797
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.88,
+          "displayValue": "2.6\u00a0s",
+          "numericValue": 2598.797
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 0.99,
+          "displayValue": "80\u00a0ms",
+          "numericValue": 84.5
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 0.45,
+          "displayValue": "0.269",
+          "numericValue": 0.2688654824310115
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.91,
+          "displayValue": "3.3\u00a0s",
+          "numericValue": 3270.9412846093446
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.97,
+          "displayValue": "2.7\u00a0s",
+          "numericValue": 2749.7970000000005
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 80\u00a0ms",
+          "numericValue": 83.64800000000001
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "2 long tasks found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.2\u00a0s",
+          "numericValue": 229.5240000000002
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 0.5,
+          "displayValue": "Est savings of 21\u00a0KiB",
+          "numericValue": 0.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\f56d0d65\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\f56d0d65\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\f56d0d65\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\f56d0d65\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\f56d0d65\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\f56d0d65\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\f56d0d65\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\f56d0d65\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\f56d0d65\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\f56d0d65\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "60d7c245",
+      "page_name": "acme-drawstring-bag",
+      "url": "https://demo.vercel.store/product/acme-drawstring-bag",
+      "timestamp": "2025-12-24T10:19:24.758Z",
+      "performance_score": 92,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.0\u00a0s",
+          "numericValue": 1030.074
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.98,
+          "displayValue": "1.9\u00a0s",
+          "numericValue": 1867.074
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 1.0,
+          "displayValue": "30\u00a0ms",
+          "numericValue": 28.5
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 0.7,
+          "displayValue": "0.17",
+          "numericValue": 0.169701199401355
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 1.0,
+          "displayValue": "1.9\u00a0s",
+          "numericValue": 1857.7630298657919
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.2\u00a0s",
+          "numericValue": 2213.174
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 60\u00a0ms",
+          "numericValue": 61.346999999999994
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "2 long tasks found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.3\u00a0s",
+          "numericValue": 286.46099999999893
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60d7c245\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60d7c245\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60d7c245\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60d7c245\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60d7c245\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60d7c245\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60d7c245\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60d7c245\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60d7c245\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60d7c245\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "464288b8",
+      "page_name": "acme-geometric-circles-t-shirt",
+      "url": "https://demo.vercel.store/product/acme-geometric-circles-t-shirt",
+      "timestamp": "2025-12-24T10:19:51.659Z",
+      "performance_score": 81,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.1\u00a0s",
+          "numericValue": 1064.5683
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.94,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2256.5683
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 1.0,
+          "displayValue": "40\u00a0ms",
+          "numericValue": 40.5
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 0.3,
+          "displayValue": "0.363",
+          "numericValue": 0.36281847629166236
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.99,
+          "displayValue": "2.0\u00a0s",
+          "numericValue": 1993.9095771157176
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2345.0683
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 60\u00a0ms",
+          "numericValue": 62.051
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "3 long tasks found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.3\u00a0s",
+          "numericValue": 326.2479999999998
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 0.0,
+          "displayValue": "Est savings of 27\u00a0KiB",
+          "numericValue": 150.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\464288b8\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\464288b8\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\464288b8\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\464288b8\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\464288b8\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\464288b8\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\464288b8\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\464288b8\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\464288b8\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\464288b8\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "8ab3bf1f",
+      "page_name": "acme-hoodie",
+      "url": "https://demo.vercel.store/product/acme-hoodie",
+      "timestamp": "2025-12-24T10:19:51.633Z",
+      "performance_score": 84,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.0\u00a0s",
+          "numericValue": 1018.449
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.93,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2297.449
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 0.99,
+          "displayValue": "70\u00a0ms",
+          "numericValue": 72.0
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 0.43,
+          "displayValue": "0.281",
+          "numericValue": 0.2811093566309367
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.99,
+          "displayValue": "2.2\u00a0s",
+          "numericValue": 2213.967391402828
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.98,
+          "displayValue": "2.5\u00a0s",
+          "numericValue": 2532.6990000000005
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 80\u00a0ms",
+          "numericValue": 78.27699999999999
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "3 long tasks found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.5\u00a0s",
+          "numericValue": 460.62699999999967
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 0.0,
+          "displayValue": "Est savings of 27\u00a0KiB",
+          "numericValue": 150.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8ab3bf1f\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8ab3bf1f\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8ab3bf1f\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8ab3bf1f\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8ab3bf1f\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8ab3bf1f\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8ab3bf1f\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8ab3bf1f\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8ab3bf1f\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8ab3bf1f\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "2b272f96",
+      "page_name": "acme-mug",
+      "url": "https://demo.vercel.store/product/acme-mug",
+      "timestamp": "2025-12-24T10:19:57.667Z",
+      "performance_score": 97,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.0\u00a0s",
+          "numericValue": 1023.0545
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.93,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2316.0545
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 1.0,
+          "displayValue": "40\u00a0ms",
+          "numericValue": 42.0
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0",
+          "numericValue": 0.0
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.92,
+          "displayValue": "3.2\u00a0s",
+          "numericValue": 3166.388861206307
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2316.0545
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 60\u00a0ms",
+          "numericValue": 63.418000000000006
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "1 long task found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.3\u00a0s",
+          "numericValue": 291.31600000000003
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 0.0,
+          "displayValue": "Est savings of 28\u00a0KiB",
+          "numericValue": 150.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\2b272f96\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\2b272f96\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\2b272f96\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\2b272f96\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\2b272f96\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\2b272f96\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\2b272f96\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\2b272f96\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\2b272f96\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\2b272f96\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "970deca1",
+      "page_name": "acme-webcam-cover",
+      "url": "https://demo.vercel.store/product/acme-webcam-cover",
+      "timestamp": "2025-12-24T10:20:45.301Z",
+      "performance_score": 89,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.0\u00a0s",
+          "numericValue": 1034.2792
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.99,
+          "displayValue": "1.6\u00a0s",
+          "numericValue": 1585.2792
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 1.0,
+          "displayValue": "30\u00a0ms",
+          "numericValue": 33.0
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 0.57,
+          "displayValue": "0.22",
+          "numericValue": 0.21964011064763853
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 1.0,
+          "displayValue": "1.8\u00a0s",
+          "numericValue": 1830.0118471331782
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.2\u00a0s",
+          "numericValue": 2242.0292
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 80\u00a0ms",
+          "numericValue": 80.249
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "1 long task found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.4\u00a0s",
+          "numericValue": 384.9419999999995
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\970deca1\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\970deca1\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\970deca1\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\970deca1\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\970deca1\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\970deca1\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\970deca1\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\970deca1\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\970deca1\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\970deca1\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "60403db7",
+      "page_name": "bags",
+      "url": "https://demo.vercel.store/search/bags",
+      "timestamp": "2025-12-24T10:20:45.431Z",
+      "performance_score": 98,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.0\u00a0s",
+          "numericValue": 1021.374
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.93,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2320.374
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 0.99,
+          "displayValue": "70\u00a0ms",
+          "numericValue": 72.99999999999977
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0.007",
+          "numericValue": 0.0069066262516844605
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.99,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2290.7707323971727
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2320.374
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 70\u00a0ms",
+          "numericValue": 65.84400000000002
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "1 long task found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.4\u00a0s",
+          "numericValue": 391.1399999999983
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 0.0,
+          "displayValue": "Est savings of 25\u00a0KiB",
+          "numericValue": 150.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60403db7\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60403db7\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60403db7\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60403db7\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60403db7\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60403db7\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60403db7\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60403db7\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60403db7\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\60403db7\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "8285abf3",
+      "page_name": "drinkware",
+      "url": "https://demo.vercel.store/search/drinkware",
+      "timestamp": "2025-12-24T10:20:48.703Z",
+      "performance_score": 98,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.0\u00a0s",
+          "numericValue": 996.403
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.93,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2301.4030000000002
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 1.0,
+          "displayValue": "60\u00a0ms",
+          "numericValue": 60.00000000000023
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0.007",
+          "numericValue": 0.0069066262516844605
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 1.0,
+          "displayValue": "1.7\u00a0s",
+          "numericValue": 1682.7863920974369
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2301.4030000000002
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 80\u00a0ms",
+          "numericValue": 78.89500000000001
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "2 long tasks found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.4\u00a0s",
+          "numericValue": 381.98999999999955
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8285abf3\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8285abf3\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8285abf3\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8285abf3\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8285abf3\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8285abf3\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8285abf3\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8285abf3\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8285abf3\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\8285abf3\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "3b0a0a40",
+      "page_name": "electronics",
+      "url": "https://demo.vercel.store/search/electronics",
+      "timestamp": "2025-12-24T10:20:53.011Z",
+      "performance_score": 95,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 0.99,
+          "displayValue": "1.2\u00a0s",
+          "numericValue": 1243.291
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.9,
+          "displayValue": "2.5\u00a0s",
+          "numericValue": 2489.291
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 0.98,
+          "displayValue": "100\u00a0ms",
+          "numericValue": 103.0
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0.007",
+          "numericValue": 0.0069066262516844605
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.78,
+          "displayValue": "4.1\u00a0s",
+          "numericValue": 4135.121013816395
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.98,
+          "displayValue": "2.6\u00a0s",
+          "numericValue": 2581.291
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 80\u00a0ms",
+          "numericValue": 82.07900000000001
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "3 long tasks found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.4\u00a0s",
+          "numericValue": 433.31199999999774
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3b0a0a40\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3b0a0a40\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3b0a0a40\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3b0a0a40\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3b0a0a40\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3b0a0a40\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3b0a0a40\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3b0a0a40\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3b0a0a40\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\3b0a0a40\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "98b59c5a",
+      "page_name": "footware",
+      "url": "https://demo.vercel.store/search/footware",
+      "timestamp": "2025-12-24T10:21:13.497Z",
+      "performance_score": 98,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.0\u00a0s",
+          "numericValue": 1031.7244
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.93,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2328.7244
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 0.99,
+          "displayValue": "70\u00a0ms",
+          "numericValue": 66.0
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0.007",
+          "numericValue": 0.0069066262516844605
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 1.0,
+          "displayValue": "1.8\u00a0s",
+          "numericValue": 1796.4966131916526
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2328.7244
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 60\u00a0ms",
+          "numericValue": 64.89200000000001
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "1 long task found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.3\u00a0s",
+          "numericValue": 336.83399999999875
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 0.0,
+          "displayValue": "Est savings of 27\u00a0KiB",
+          "numericValue": 150.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\98b59c5a\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\98b59c5a\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\98b59c5a\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\98b59c5a\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\98b59c5a\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\98b59c5a\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\98b59c5a\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\98b59c5a\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\98b59c5a\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\98b59c5a\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "06219bb2",
+      "page_name": "headwear",
+      "url": "https://demo.vercel.store/search/headwear",
+      "timestamp": "2025-12-24T10:21:15.356Z",
+      "performance_score": 98,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.1\u00a0s",
+          "numericValue": 1054.3308
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.92,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2347.3307999999997
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 1.0,
+          "displayValue": "60\u00a0ms",
+          "numericValue": 58.0
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0.007",
+          "numericValue": 0.0069066262516844605
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.99,
+          "displayValue": "2.2\u00a0s",
+          "numericValue": 2187.734872523628
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2347.3307999999997
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 70\u00a0ms",
+          "numericValue": 65.09400000000001
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "1 long task found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.3\u00a0s",
+          "numericValue": 335.9189999999987
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 0.0,
+          "displayValue": "Est savings of 27\u00a0KiB",
+          "numericValue": 150.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06219bb2\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06219bb2\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06219bb2\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06219bb2\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06219bb2\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06219bb2\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06219bb2\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06219bb2\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06219bb2\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\06219bb2\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "007e7dbf",
+      "page_name": "hoodies",
+      "url": "https://demo.vercel.store/search/hoodies",
+      "timestamp": "2025-12-24T10:21:17.322Z",
+      "performance_score": 98,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.0\u00a0s",
+          "numericValue": 986.361
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.93,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2289.361
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 1.0,
+          "displayValue": "30\u00a0ms",
+          "numericValue": 34.0
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0.007",
+          "numericValue": 0.0069066262516844605
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 0.99,
+          "displayValue": "2.0\u00a0s",
+          "numericValue": 1962.1041629843899
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2289.361
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 60\u00a0ms",
+          "numericValue": 58.20599999999999
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "1 long task found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.3\u00a0s",
+          "numericValue": 284.9859999999995
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 0.5,
+          "displayValue": "Est savings of 28\u00a0KiB",
+          "numericValue": 0.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\007e7dbf\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\007e7dbf\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\007e7dbf\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\007e7dbf\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\007e7dbf\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\007e7dbf\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\007e7dbf\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\007e7dbf\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\007e7dbf\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\007e7dbf\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "25771a6e",
+      "page_name": "shirts",
+      "url": "https://demo.vercel.store/search/shirts",
+      "timestamp": "2025-12-24T10:20:21.147Z",
+      "performance_score": 98,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.0\u00a0s",
+          "numericValue": 1030.5194000000001
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.93,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2332.5194
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 1.0,
+          "displayValue": "40\u00a0ms",
+          "numericValue": 41.0
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0.007",
+          "numericValue": 0.0069066262516844605
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 1.0,
+          "displayValue": "1.6\u00a0s",
+          "numericValue": 1592.829940291815
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.3\u00a0s",
+          "numericValue": 2332.5194
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 80\u00a0ms",
+          "numericValue": 76.46700000000001
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "1 long task found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.3\u00a0s",
+          "numericValue": 333.0189999999994
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 0.0,
+          "displayValue": "Est savings of 21\u00a0KiB",
+          "numericValue": 150.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\25771a6e\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\25771a6e\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\25771a6e\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\25771a6e\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\25771a6e\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\25771a6e\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\25771a6e\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\25771a6e\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\25771a6e\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\25771a6e\\thumbnails\\7.jpeg"
+        ]
+      }
+    },
+    {
+      "page_id": "b0f85199",
+      "page_name": "stickers",
+      "url": "https://demo.vercel.store/search/stickers",
+      "timestamp": "2025-12-24T10:20:21.236Z",
+      "performance_score": 98,
+      "metrics": {
+        "first-contentful-paint": {
+          "title": "First Contentful Paint",
+          "score": 1.0,
+          "displayValue": "1.1\u00a0s",
+          "numericValue": 1053.5714
+        },
+        "largest-contentful-paint": {
+          "title": "Largest Contentful Paint",
+          "score": 0.92,
+          "displayValue": "2.4\u00a0s",
+          "numericValue": 2351.5714
+        },
+        "total-blocking-time": {
+          "title": "Total Blocking Time",
+          "score": 0.99,
+          "displayValue": "80\u00a0ms",
+          "numericValue": 84.5
+        },
+        "cumulative-layout-shift": {
+          "title": "Cumulative Layout Shift",
+          "score": 1.0,
+          "displayValue": "0.007",
+          "numericValue": 0.0069066262516844605
+        },
+        "speed-index": {
+          "title": "Speed Index",
+          "score": 1.0,
+          "displayValue": "1.8\u00a0s",
+          "numericValue": 1760.419030677364
+        },
+        "interactive": {
+          "title": "Time to Interactive",
+          "score": 0.99,
+          "displayValue": "2.4\u00a0s",
+          "numericValue": 2356.5214
+        },
+        "server-response-time": {
+          "title": "Initial server response time was short",
+          "score": 1.0,
+          "displayValue": "Root document took 80\u00a0ms",
+          "numericValue": 83.679
+        },
+        "long-tasks": {
+          "title": "Avoid long main-thread tasks",
+          "score": 1.0,
+          "displayValue": "1 long task found",
+          "numericValue": null
+        },
+        "bootup-time": {
+          "title": "JavaScript execution time",
+          "score": 1.0,
+          "displayValue": "0.4\u00a0s",
+          "numericValue": 351.4699999999988
+        },
+        "uses-optimized-images": {
+          "title": "Efficiently encode images",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "modern-image-formats": {
+          "title": "Serve images in next-gen formats",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "unused-css-rules": {
+          "title": "Reduce unused CSS",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "render-blocking-resources": {
+          "title": "Eliminate render-blocking resources",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "unused-javascript": {
+          "title": "Reduce unused JavaScript",
+          "score": 0.0,
+          "displayValue": "Est savings of 27\u00a0KiB",
+          "numericValue": 150.0
+        },
+        "uses-text-compression": {
+          "title": "Enable text compression",
+          "score": 1.0,
+          "displayValue": "",
+          "numericValue": 0.0
+        },
+        "uses-long-cache-ttl": {
+          "title": "Uses efficient cache policy on static assets",
+          "score": 1.0,
+          "displayValue": "0 resources found",
+          "numericValue": 0.0
+        },
+        "uses-http2": {
+          "title": "Use HTTP/2",
+          "score": 1.0,
+          "displayValue": null,
+          "numericValue": 0.0
+        },
+        "third-party-summary": {
+          "title": "Minimize third-party usage",
+          "score": null,
+          "displayValue": null,
+          "numericValue": null
+        }
+      },
+      "screenshots": {
+        "screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\b0f85199\\screenshot.jpeg",
+        "full_screenshot": "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\b0f85199\\full-screenshot.jpeg",
+        "thumbnails": [
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\b0f85199\\thumbnails\\0.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\b0f85199\\thumbnails\\1.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\b0f85199\\thumbnails\\2.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\b0f85199\\thumbnails\\3.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\b0f85199\\thumbnails\\4.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\b0f85199\\thumbnails\\5.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\b0f85199\\thumbnails\\6.jpeg",
+          "C:\\Users\\Neyndra Global\\Documents\\Work\\Site360-Main\\Site-360\\project\\analysis\\perfomance\\screenshots\\demo.vercel.store\\b0f85199\\thumbnails\\7.jpeg"
+        ]
+      }
+    }
+  ]
+}

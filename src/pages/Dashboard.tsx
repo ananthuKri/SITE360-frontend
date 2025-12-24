@@ -1,8 +1,15 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import Performance from '../components/dashboard/Performance';
+import analyticsDataRaw from '../assets/processed.json';
+import type { AnalyticsData } from '../types/analytics';
+
+const analyticsData = analyticsDataRaw as AnalyticsData;
 
 const Dashboard: React.FC = () => {
   const [isDarkMode, setIsDarkMode] = useState(document.documentElement.classList.contains('dark'));
+  const [activeTab, setActiveTab] = useState('performance'); // Default to performance as per user snippet
+  const [urlInput, setUrlInput] = useState('');
   const navigate = useNavigate();
 
   const toggleDarkMode = () => {
@@ -18,16 +25,27 @@ const Dashboard: React.FC = () => {
   };
 
   const menuItems = [
-    { icon: 'speed', label: 'Performance', active: true, filled: true },
-    { icon: 'search', label: 'SEO' },
-    { icon: 'accessibility_new', label: 'Accessibility' },
+    { id: 'performance', icon: 'speed', label: 'Performance', active: true },
+    { id: 'seo', icon: 'search', label: 'SEO' },
+    { id: 'accessibility', icon: 'accessibility_new', label: 'Accessibility' },
   ];
+
+  const handleUrlSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!urlInput.trim()) return;
+    setActiveTab('performance');
+  };
+
+  const handleTabClick = (tabId: string) => {
+    setActiveTab(tabId);
+  };
 
   return (
     <div className="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display overflow-hidden h-screen w-full flex">
+      {/* Sidebar */}
       <aside className="w-72 flex-none flex flex-col bg-white dark:bg-[#111318] border-r border-slate-200 dark:border-slate-800 h-full transition-all duration-300">
         <div className="h-20 flex items-center px-6 border-b border-transparent dark:border-slate-800/50">
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3 cursor-pointer" onClick={() => setActiveTab('performance')}>
             <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-primary text-white">
               <span className="material-symbols-outlined" style={{ fontSize: '20px' }}>pie_chart</span>
             </div>
@@ -36,19 +54,19 @@ const Dashboard: React.FC = () => {
         </div>
         <nav className="flex-1 flex flex-col gap-2 px-4 py-6 overflow-y-auto">
           <div className="flex flex-col gap-1">
-            {menuItems.map((item, index) => (
-              <a 
-                key={index}
-                className={`group flex items-center gap-3 px-3 py-3 rounded-xl transition-all ${
-                  item.active 
+            {menuItems.map((item) => (
+              <button 
+                key={item.id}
+                onClick={() => handleTabClick(item.id)}
+                className={`group flex items-center gap-3 px-3 py-3 rounded-xl transition-all text-left w-full ${
+                  activeTab === item.id 
                     ? 'bg-primary text-white shadow-md shadow-primary/20' 
                     : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800/50 hover:text-primary dark:hover:text-white'
                 }`} 
-                href="#"
               >
-                <span className={`material-symbols-outlined ${item.filled ? 'icon-filled' : ''}`}>{item.icon}</span>
-                <span className={`text-sm ${item.active ? 'font-semibold' : 'font-medium'}`}>{item.label}</span>
-              </a>
+                <span className={`material-symbols-outlined ${activeTab === item.id ? 'icon-filled' : ''}`}>{item.icon}</span>
+                <span className={`text-sm ${activeTab === item.id ? 'font-semibold' : 'font-medium'}`}>{item.label}</span>
+              </button>
             ))}
           </div>
         </nav>
@@ -69,12 +87,41 @@ const Dashboard: React.FC = () => {
           </div>
         </div>
       </aside>
+
+      {/* Main Content */}
       <main className="flex-1 flex flex-col h-full overflow-hidden relative">
-        <header className="h-20 flex-none flex items-center justify-between px-8 bg-background-light dark:bg-background-dark">
+        <header className="h-20 flex-none flex items-center justify-between px-8 bg-background-light dark:bg-background-dark border-b border-transparent dark:border-slate-800/50">
           <div className="flex flex-col justify-center">
-            <h2 className="text-2xl font-extrabold text-slate-900 dark:text-white leading-tight">Dashboard Overview</h2>
-            <p className="text-sm text-slate-500 dark:text-slate-400 font-medium">Welcome back! Here is your site overview.</p>
+            <h2 className="text-2xl font-extrabold text-slate-900 dark:text-white leading-tight">
+              {activeTab === 'performance' ? 'Performance Reports' : activeTab.charAt(0).toUpperCase() + activeTab.slice(1) + ' Analysis'}
+            </h2>
+            <p className="text-sm text-slate-500 dark:text-slate-400 font-medium">
+              {activeTab === 'performance' ? "Detailed metrics for your site's performance." : `Viewing ${activeTab} data for specified URL.`}
+            </p>
           </div>
+
+          <div className="flex-1 max-w-xl mx-8">
+            <form onSubmit={handleUrlSubmit} className="relative group">
+              <input 
+                type="text" 
+                value={urlInput}
+                onChange={(e) => setUrlInput(e.target.value)}
+                placeholder="Analyze a new URL..." 
+                className="w-full h-12 pl-12 pr-28 rounded-2xl bg-white dark:bg-[#111318] border border-slate-200 dark:border-slate-800 text-sm font-medium text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-600 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all shadow-sm"
+                required
+                style={{ paddingLeft: '41px' }}
+              />
+              <span className="absolute left-4 top-1/2 -translate-y-1/2 material-symbols-outlined text-slate-400">search</span>
+              <button 
+                type="submit"
+                className="absolute right-1.5 top-1/2 -translate-y-1/2 h-9 px-4 rounded-xl bg-primary hover:bg-blue-600 text-white text-xs font-bold transition-all shadow-md shadow-primary/20 active:scale-95"
+                style={{ paddingLeft: '24px', paddingRight: '24px' }}
+              >
+                Go
+              </button>
+            </form>
+          </div>
+
           <div className="flex items-center gap-4">
             <button 
               aria-label="Toggle Dark Mode" 
@@ -90,29 +137,16 @@ const Dashboard: React.FC = () => {
             <div className="w-10 h-10 rounded-full bg-gradient-to-tr from-primary to-blue-400 border-2 border-white dark:border-slate-800 shadow-md"></div>
           </div>
         </header>
-        <div className="flex-1 overflow-y-auto px-8 pb-8">
-          <div className="w-full h-full flex flex-col">
-            <div className="flex-1 flex items-center justify-center min-h-[500px] rounded-3xl border border-dashed border-slate-300 dark:border-slate-700 bg-white/50 dark:bg-[#161b22]/50 backdrop-blur-sm p-8">
-              <div className="max-w-md w-full flex flex-col items-center text-center gap-8 animate-in fade-in zoom-in duration-500">
-                <div className="relative w-full aspect-[16/9] bg-gradient-to-br from-slate-100 to-slate-200 dark:from-slate-800 dark:to-[#0f141c] rounded-2xl overflow-hidden shadow-inner flex items-center justify-center group">
-                  <div className="absolute inset-0 opacity-20 dark:opacity-10 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary via-transparent to-transparent"></div>
-                  <div className="w-16 h-16 rounded-2xl bg-white dark:bg-slate-700 shadow-xl flex items-center justify-center text-primary dark:text-blue-400 mb-4 z-10 group-hover:scale-110 transition-transform duration-300">
-                    <span className="material-symbols-outlined" style={{ fontSize: '32px' }}>analytics</span>
-                  </div>
-                  <div className="absolute bottom-0 left-0 right-0 h-1/2 bg-gradient-to-t from-white/80 dark:from-[#111318]/80 to-transparent"></div>
-                </div>
-                <div className="space-y-3">
-                  <h3 className="text-xl font-bold text-slate-900 dark:text-white">Select a metric to view reports</h3>
-                  <p className="text-slate-500 dark:text-slate-400 text-base leading-relaxed">
-                    Your dashboard is ready. Choose a category from the sidebar like Performance or SEO to view detailed analytics and insights.
-                  </p>
-                </div>
-                <button className="inline-flex items-center justify-center h-11 px-6 font-semibold tracking-wide text-white transition-colors rounded-xl bg-primary hover:bg-blue-600 focus:ring-4 focus:ring-blue-500/20 shadow-lg shadow-blue-500/30">
-                  <span>View Documentation</span>
-                </button>
-              </div>
+
+        <div className="flex-1 overflow-y-auto px-8 py-8 custom-scrollbar">
+          {activeTab === 'performance' ? (
+            <Performance data={analyticsData} searchQuery={urlInput} />
+          ) : (
+            <div className="flex flex-col items-center justify-center h-full text-slate-500 dark:text-slate-400 gap-4">
+              <span className="material-symbols-outlined text-6xl">construction</span>
+              <p className="text-xl font-semibold">{activeTab.toUpperCase()} View is coming soon</p>
             </div>
-          </div>
+          )}
         </div>
       </main>
     </div>
